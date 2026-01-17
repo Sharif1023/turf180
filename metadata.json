@@ -1,0 +1,7 @@
+{
+  "name": "EliteTurf - Premium Slot Booking",
+  "description": "A high-end sports turf booking platform with real-time slot management, admin dashboard, and automated invoice generation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
